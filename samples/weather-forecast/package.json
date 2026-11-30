@@ -90,7 +90,7 @@
     "@typescript-eslint/typescript-estree/minimatch": "9.0.7",
     "serialize-javascript": "7.0.5",
     "svgo": "3.3.5",
-    "node-forge": "1.4.0",
+    "node-forge": "1.4.3",
     "picomatch": "2.3.2",
     "jest-util/picomatch": "4.0.4",
     "lodash": "4.18.1",
