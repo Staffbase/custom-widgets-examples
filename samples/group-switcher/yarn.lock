@@ -848,7 +848,7 @@
 
 "@staffbase/widget-sdk@^3.19.1":
   version "3.19.9"
-  resolved "https://npm.pkg.github.com/download/@Staffbase/widget-sdk/3.19.9/7943a6d816f03ef32223dcde0878cbff1015b42c#7943a6d816f03ef32223dcde0878cbff1015b42c"
+  resolved "https://registry.yarnpkg.com/@staffbase/widget-sdk/-/widget-sdk-3.19.9.tgz#7943a6d816f03ef32223dcde0878cbff1015b42c"
   integrity sha512-91/G1ZK/ksjncFBK2bNf1GgN0IwYi5gHHMgilEsV1yvS/TdVm8BJZEfW7IBpuHRp/22VlrUNd8fUbezGSETtdg==
   dependencies:
     "@rjsf/core" "^6.3.1"
