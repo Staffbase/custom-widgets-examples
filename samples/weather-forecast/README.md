@@ -20,6 +20,12 @@ $ yarn install
 | `yarn run lint:fix` | Fixes style issues in the codebase |
 
 
+## API key
+
+The widget needs an [openweathermap.org](https://openweathermap.org/api) API key, which is stored in the widget settings.
+
+> **Warning:** Widget settings are visible to everyone who can view the page. Use only a restricted key that is safe to publish, for example a dedicated key with a low usage limit. Never enter a Staffbase API token or another secret.
+
 ## Building the form for configuration
 
 This project uses [react-jsonschema-form](https://rjsf-team.github.io/react-jsonschema-form/) for configuring the widget properties. For more information consult their [documentation](https://rjsf-team.github.io/react-jsonschema-form/docs/)
