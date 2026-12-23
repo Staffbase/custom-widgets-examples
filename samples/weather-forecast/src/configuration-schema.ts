@@ -62,6 +62,6 @@ export const uiSchema: UiSchema = {
   },
   apikey: {
     "ui:help":
-      "Enter a valid openweathermap.org API key. The key is used to retrieve data from the service.",
+      "Enter a valid openweathermap.org API key. The key is used to retrieve data from the service. It is visible to everyone who can view the page: use only a restricted key that is safe to publish, never a Staffbase API token or another secret.",
   },
 };
