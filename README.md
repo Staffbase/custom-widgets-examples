@@ -8,6 +8,9 @@ This repository holds an example widget as showcase for the Staffbase custom wid
 
 This widget can be used to display the weather at the current time or a fixed date in the future for an individual city. To show the weather the city (optional with country code) needs to be added in the widget configuration.
 
+## Group Switcher
+The [group switcher](samples/group-switcher) lets viewers join or leave configured groups themselves. It uses the viewer's own session and needs no API token.
+
 
 More information about Staffbase custom widgets can be found here:
 [Custom Widget Documentation](https://developers.staffbase.com/guide/customwidget-development)
