@@ -1,0 +1,14 @@
+{
+  "flag": {
+    "protected": true,
+    "description": "Staffbase Demo Widgets: Upcoming Celebrations",
+    "title": "Upcoming Celebrations"
+  },
+  "bundles": [
+    {
+      "module": "staffbase.upcoming-celebrations.js",
+      "tagNames": ["upcoming-celebrations"],
+      "attributes": ["birthdayfield", "birthdayformat", "anniversaryfield", "anniversaryformat", "days"]
+    }
+  ]
+}
