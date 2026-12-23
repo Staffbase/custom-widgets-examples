@@ -1,0 +1,9 @@
+{
+  "bundles": [
+    {
+      "module": "staffbase.group-switcher.js",
+      "tagNames": ["group-switcher"],
+      "attributes": ["groupids"]
+    }
+  ]
+}
