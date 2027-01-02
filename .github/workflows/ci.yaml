@@ -40,3 +40,7 @@ jobs:
       - name: Run Tests
         working-directory: samples/weather-forecast
         run: yarn test
+
+      - name: Check Upcoming Celebrations
+        working-directory: samples/upcoming-celebrations
+        run: yarn install --frozen-lockfile && yarn build && yarn lint && yarn type-check && yarn test
